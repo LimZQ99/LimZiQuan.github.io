@@ -1,4 +1,3 @@
-
 ---
 title: "RoboCup Malaysia Open 2025"
 excerpt: "Mechanical and electrical design and development of the MAR MK3 autonomous service robot."

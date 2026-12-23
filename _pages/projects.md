@@ -1,4 +1,3 @@
-
 ---
 title: "Engineering Projects"
 layout: collection
