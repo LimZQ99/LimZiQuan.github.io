@@ -1,0 +1,100 @@
+
+---
+title: "RoboCup Malaysia 2025"
+excerpt: "Mechanical and Electrical design for development of MAR MK3."
+layout: single
+author_profile: true
+---
+
+## Project Overview
+
+The MAR MK3 is a robotics project developed
+for the RoboCup Malaysia Open 2025 competition under UTAR RoboCup Team.
+
+The project focuses on the development of a service robot that capable of 
+navigating and carry out daly task in a physical simulated housing environment. 
+The robot consist of a omni-directional base with a 5 DOF robotic arm for locomotion and manipulation.
+
+## Project Information
+
+| Parameter | Description |
+|---|---|
+| Year | 2025 |
+| Organisation | UTAR RoboCup Team |
+| Role | Mechanical Design |
+| Technologies | Swerve Drive | Custome Robotic Arm |
+| Category | Robotics and Mechanical Design |
+
+## Design Objectives
+
+- Develop a reliable rope climbing mechanism.
+- Minimise the overall robot weight.
+- Optimise the mechanical structure.
+- Ensure stability during climbing operations.
+
+
+## My Contributions
+
+As part of the team, I was responsible for
+the mechanical and electrical development of the MAR MK3.
+
+Mechanical
+- Designed the robot's mechanical structure.
+- Developed the omni-directional base and manipulator.
+- Created 3D CAD models and mechanical assemblies.
+- Optimised the mechanical design to allow every component to 
+  fit inside a 500mm x 500mm footprint and does not introduces any inteference with locomotion.
+- Selected suitable mechanical components and materials.
+- Conducted all prototype fabrication and assembly.
+- Conducted mechanical testing and design iterations.
+- Collaborated with the programming teams for system integration.
+
+Electrical
+- Select appropriate component and sensors based on the agreed robot's requirement.
+- Designed the power system for the robot.
+- Conducted all cables and PCB prototype and testing.
+- Cable routing and installation.
+- Conducted power erection test
+- Collaborated with the programming teams for system integration.
+
+## Mechanical Design
+
+### Overall Mechanical Assembly
+
+![Overall Mechanical Assembly](/assets/images/projects/robocup_malaysia_open_2025/Fullrobot.jpg)
+*Figure 1: Final robot mechanical assembly.*
+
+(/assets/images/projects/robocup_malaysia_open_2025/isoview.png)
+*Figure 2: Isometric view of the robot mechanical assembled robot.*
+
+(/assets/images/projects/robocup_malaysia_open_2025/isoview(inner_component).png)
+*Figure 3: Isometric view of the robot internal component assembly.*
+
+(/assets/images/projects/robocup_malaysia_open_2025/innerComponent.jpg)
+*Figure 4: Actual internal component assembly.*
+
+(/assets/images/projects/robocup_malaysia_open_2025/isoview(swerve).png)
+*Figure 5: Isometric view of the Swerve Drive mechanical assembly.*
+
+(/assets/images/projects/robocup_malaysia_open_2025/swerve.jpg)
+*Figure 5: Actual Swerve Drive mechanical assembly.*
+
+## Hardware and Components
+
+*Insert hardware specifications here.*
+
+## Engineering Challenges
+
+*Describe the engineering challenges and solutions.*
+
+## Prototype and Testing
+
+*Insert prototype photographs and testing results.*
+
+## Final Results
+
+*Insert final performance and competition results.*
+
+## Lessons Learned
+
+*Describe the engineering experience gained.*

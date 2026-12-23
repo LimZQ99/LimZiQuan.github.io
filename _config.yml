@@ -91,6 +91,13 @@ footer:
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/zi-quan-lim-69429b245/"
 
+
+collections:
+  portfolio:
+    output: true
+    permalink: /:collection/:path/
+
+
 defaults:
   # _posts
   - scope:
