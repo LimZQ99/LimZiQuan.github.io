@@ -16,7 +16,7 @@
 title: Lim Zi Quan
 email: limziquan6@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Electrical and Electronic Engineering | Robotics | Mechanical Design
+  Electrical and Electronic Engineering
 X_username: lim ziquan
 github_username: LimZQ99
 linkedIn_username: Zi Quan Lim
@@ -59,12 +59,12 @@ plugins:
 author:
   name   : "Zi Quan Lim"
   avatar : "/assets/images/LimZQ.webp"
-  bio    : "Electrical and Electronic Engineering | Robotics | Mechanical Design"
+  bio    : "Electrical and Electronic Engineering"
   location: "Malaysia"
   
   links:
     - label: "X"
-      icon: "fab fa-fw fa-twitter-square"
+      icon: "fab fa-fw fa-x-square"
       url: "https://x.com/limziquan6"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
