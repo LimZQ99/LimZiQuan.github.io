@@ -1,7 +1,16 @@
 ---
-# You don't need to edit this file, it's empty on purpose.
-# Edit theme's home layout instead if you wanna make some changes
-# See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-layout: home
+layout: archive
 author_profile: true
 ---
+
+{% if site.posts.size == 0 %}
+  <h2 class="archive__subtitle">Engineering Projects</h2>
+  {% assign entries = site.portfolio %}
+{% else %}
+  <h2 class="archive__subtitle">Recent Posts</h2>
+  {% assign entries = paginator.posts | default: site.posts %}
+{% endif %}
+<div class="entries-list">
+  {% include documents-collection.html entries=entries type="list" %}
+</div>
+{% include paginator.html %}
