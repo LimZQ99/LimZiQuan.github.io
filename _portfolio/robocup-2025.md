@@ -20,18 +20,11 @@ cad_gallery:
 
 ## Project Overview
 
-The MAR MK3 is a robotics project developed for the
-RoboCup Malaysia Open 2025 competition under the
-UTAR RoboCup Team.
+The MAR MK3 is a robotics project developed for the RoboCup Malaysia Open 2025 competition under the UTAR RoboCup Team.
 
-The project focuses on the development of an autonomous
-service robot capable of navigating and performing daily
-tasks within a simulated domestic environment.
+The project focuses on the development of an autonomous service robot capable of navigating and performing daily tasks within a simulated domestic environment.
 
-The robot consists of an omnidirectional mobile base
-equipped with a swerve drive system and a custom
-5-degree-of-freedom (5-DOF) robotic arm, enabling
-both locomotion and object manipulation.
+The robot consists of an omnidirectional mobile base equipped with a swerve drive system and a custom 5-degree-of-freedom (5-DOF) robotic arm, enabling both locomotion and object manipulation.
 
 ## Project Information
 
@@ -47,58 +40,37 @@ both locomotion and object manipulation.
 
 ## Design Objectives
 
-- Develop a reliable autonomous service robot capable
-  of operating within a simulated domestic environment.
-- Develop an omnidirectional mobile base using a
-  swerve drive system.
-- Develop a custom robotic manipulator for object
-  manipulation tasks.
-- Optimise the mechanical design to accommodate all
-  components within a 500 mm × 500 mm footprint.
-- Ensure structural rigidity, mobility and ease
-  of maintenance.
-- Develop a reliable electrical power distribution
-  system.
-- Facilitate mechanical, electrical and software
-  system integration.
+- Develop a reliable autonomous service robot capable   of operating within a simulated domestic environment.
+- Develop an omnidirectional mobile base using a swerve drive system.
+- Develop a custom robotic manipulator for object manipulation tasks.
+- Optimise the mechanical design to accommodate all components within a 500 mm × 500 mm footprint.
+- Ensure structural rigidity, mobility and ease of maintenance.
+- Develop a reliable electrical power distribution system.
+- Facilitate mechanical, electrical and software system integration.
 
 ## My Contributions
 
-As part of the development team, I was responsible
-for the mechanical and electrical development
-of the MAR MK3.
+As part of the development team, I was responsible for the mechanical and electrical development of the MAR MK3.
 
 ### Mechanical Development
 
 - Designed the robot's overall mechanical structure.
-- Developed the omnidirectional mobile base and
-  robotic manipulator.
+- Developed the omnidirectional mobile base and robotic manipulator.
 - Created 3D CAD models and mechanical assemblies.
-- Optimised the mechanical design to accommodate
-  all components within a 500 mm × 500 mm footprint
-  without introducing mechanical interference during
-  locomotion.
-- Selected suitable mechanical components and materials
-  based on the robot's design requirements.
-- Carried out prototype fabrication and mechanical
-  assembly.
-- Conducted mechanical testing and iterative design
-  improvements.
-- Collaborated with the software development team
-  for system integration.
+- Optimised the mechanical design to accommodate all components within a 500 mm × 500 mm footprint without introducing mechanical interference during locomotion.
+- Selected suitable mechanical components and materials based on the robot's design requirements.
+- Carried out prototype fabrication and mechanical assembly.
+- Conducted mechanical testing and iterative design improvements.
+- Collaborated with the software development team for system integration.
 
 ### Electrical Development
 
-- Selected appropriate electrical components and
-  sensors based on the agreed system requirements.
+- Selected appropriate electrical components and sensors based on the agreed system requirements.
 - Designed the robot's electrical power system.
-- Developed and tested cable assemblies and PCB
-  prototypes.
-- Performed cable routing, wiring and electrical
-  component installation.
+- Developed and tested cable assemblies and PCB prototypes.
+- Performed cable routing, wiring and electrical component installation.
 - Conducted power system testing and verification.
-- Collaborated with the software development team
-  to facilitate hardware and software integration.
+- Collaborated with the software development team to facilitate hardware and software integration.
 
 ## Mechanical Design
 
@@ -106,14 +78,9 @@ of the MAR MK3.
 
 {% include gallery id="cad_gallery" layout="half" caption="CAD models of the MAR MK3 mechanical assembly and its subsystems." %}
 
-The mechanical assembly was designed with consideration
-of structural rigidity, compactness, component
-accessibility and ease of assembly.
+The mechanical assembly was designed with consideration of structural rigidity, compactness, component accessibility and ease of assembly.
 
-The overall mechanical design was optimised to
-accommodate the locomotion system, robotic manipulator,
-electrical components and sensors within the specified
-footprint.
+The overall mechanical design was optimised to accommodate the locomotion system, robotic manipulator, electrical components and sensors within the specified footprint.
 
 ![Overall Mechanical Assembly](/assets/images/projects/robocup_malaysia_open_2025/Fullrobot.jpg)
 
@@ -131,12 +98,9 @@ footprint.
 
 ### Swerve Drive Mechanism
 
-The swerve drive system enables omnidirectional
-locomotion by controlling the driving and steering
-motion of each swerve module.
+The swerve drive system enables omnidirectional locomotion by controlling the driving and steering motion of each swerve module.
 
-This configuration provides greater manoeuvrability
-within confined domestic environments.
+This configuration provides greater manoeuvrability within confined domestic environments.
 
 ![Swerve Drive CAD](/assets/images/projects/robocup_malaysia_open_2025/isoview(swerve).png)
 
@@ -148,9 +112,7 @@ within confined domestic environments.
 
 ### Robotic Manipulator
 
-The MAR MK3 is equipped with a custom 5-DOF robotic
-arm designed to perform object manipulation tasks
-within a domestic environment.
+The MAR MK3 is equipped with a custom 5-DOF robotic arm designed to perform object manipulation tasks within a domestic environment.
 
 ![Manipulator CAD Assembly](/assets/images/projects/robocup_malaysia_open_2025/act(arm).jpg)
 
@@ -182,51 +144,29 @@ within a domestic environment.
 
 **Problem:**
 
-The swerve drive system experienced cable tangling
-during steering operations, resulting in damage to
-sensors, cables and 3D-printed components.
+The swerve drive system experienced cable tangling during steering operations, resulting in damage to sensors, cables and 3D-printed components.
 
-The issue arose when a swerve module attempted to
-rotate beyond 360°. The drive motor cables became
-entangled, exerting mechanical stress on the
-3D-printed structure supporting the sensors and
-signal cables.
+The issue arose when a swerve module attempted to rotate beyond 360°. The drive motor cables became entangled, exerting mechanical stress on the 3D-printed structure supporting the sensors and signal cables.
 
-In severe cases, the entangled cables damaged the
-supporting structure and associated electrical
-components.
+In severe cases, the entangled cables damaged the supporting structure and associated electrical components.
 
 **Solution:**
 
-An initial hardware-based solution was to incorporate
-a slip ring into each swerve module, allowing continuous
-rotation while maintaining electrical connectivity.
+An initial hardware-based solution was to incorporate a slip ring into each swerve module, allowing continuous rotation while maintaining electrical connectivity.
 
-However, implementing slip rings introduced additional
-costs and development time, making this approach less
-feasible within the available project constraints.
+However, implementing slip rings introduced additional costs and development time, making this approach less feasible within the available project constraints.
 
-As an alternative, the software development team
-proposed limiting the steering rotation to a maximum
-of 380° and implementing an automatic cable unwinding
-sequence.
+As an alternative, the software development team proposed limiting the steering rotation to a maximum of 380° and implementing an automatic cable unwinding sequence.
 
-The unwinding sequence rotates the affected swerve
-module in the opposite direction when the robot
-comes to a stop or whenever unwinding is necessary.
+The unwinding sequence rotates the affected swerve module in the opposite direction when the robot comes to a stop or whenever unwinding is necessary.
 
 **Outcome:**
 
-The software-based solution significantly reduced
-the occurrence of cable-related damage without
-requiring major hardware modifications.
+The software-based solution significantly reduced the occurrence of cable-related damage without requiring major hardware modifications.
 
-However, routine inspections remained necessary
-to ensure that the cables, sensors and supporting
-structures were not damaged during operation.
+However, routine inspections remained necessary to ensure that the cables, sensors and supporting structures were not damaged during operation.
 
-This solution served as a practical compromise
-between system reliability, development time
+This solution served as a practical compromise between system reliability, development time
 and implementation cost.
 
 
@@ -234,16 +174,11 @@ and implementation cost.
 
 ### Final Robot Performance
 
-The MAR MK3 successfully demonstrated its intended
-locomotion and manipulation capabilities.
+The MAR MK3 successfully demonstrated its intended locomotion and manipulation capabilities.
 
-The robot successfully navigated the competition
-environment, while the robotic manipulator operated
-as expected during testing.
+The robot successfully navigated the competition environment, while the robotic manipulator operated as expected during testing.
 
-The overall performance demonstrated the feasibility
-of the proposed mechanical and electrical design
-concepts.
+The overall performance demonstrated the feasibility of the proposed mechanical and electrical design concepts.
 
 ### Competition Achievement
 
@@ -265,58 +200,38 @@ concepts.
 
 ### Technical Development
 
-- Improved my understanding of mechanical design
-  and structural optimisation.
-- Developed practical experience in designing
-  robotic systems under strict dimensional constraints.
-- Strengthened my CAD modelling and mechanical
-  assembly skills.
-- Gained experience in iterative prototyping,
-  fabrication and mechanical troubleshooting.
-- Developed a better understanding of design
-  for manufacturing and assembly.
-- Strengthened my knowledge of electrical power
-  system design and component integration.
-- Gained practical experience in cable management
-  for rotating mechanical systems.
-- Developed a better understanding of the interaction
-  between mechanical, electrical and software systems.
+- Improved my understanding of mechanical design and structural optimisation.
+- Developed practical experience in designing robotic systems under strict dimensional constraints.
+- Strengthened my CAD modelling and mechanical assembly skills.
+- Gained experience in iterative prototyping, fabrication and mechanical troubleshooting.
+- Developed a better understanding of design for manufacturing and assembly.
+- Strengthened my knowledge of electrical power system design and component integration.
+- Gained practical experience in cable management for rotating mechanical systems.
+- Developed a better understanding of the interaction between mechanical, electrical and software systems.
 
 ### Professional Development
 
-- Improved collaboration across mechanical,
-  electrical and software development teams.
-- Strengthened engineering problem-solving
-  and decision-making skills.
-- Developed better time and resource
-  management skills.
-- Learned the importance of balancing theoretical
-  design with practical manufacturing limitations.
-- Developed a better understanding of engineering
-  trade-offs involving cost, development time
-  and system reliability.
+- Improved collaboration across mechanical, electrical and software development teams.
+- Strengthened engineering problem-solving and decision-making skills.
+- Developed better time and resource management skills.
+- Learned the importance of balancing theoretical design with practical manufacturing limitations.
+- Developed a better understanding of engineering trade-offs involving cost, development time and system reliability.
 
 ### Future Improvements
 
 #### Swerve Drive System
 
-Incorporate appropriately rated slip rings into
-each swerve module to address cable tangling and
-enable continuous steering rotation without
-damaging the electrical connections.
+Incorporate appropriately rated slip rings into each swerve module to address cable tangling and enable continuous steering rotation without damaging the electrical connections.
 
 #### Robotic Manipulator
 
-Upgrade the existing 5-DOF robotic manipulator
-to a minimum of 6 DOF to improve its dexterity
+Upgrade the existing 5-DOF robotic manipulator to a minimum of 6 DOF to improve its dexterity
 and flexibility when performing manipulation tasks.
 
 #### Software Integration
 
-Integrate MoveIt 2 into the ROS 2 control
-architecture to facilitate motion planning,
+Integrate MoveIt 2 into the ROS 2 control architecture to facilitate motion planning,
 collision avoidance and robotic arm control.
 
-These improvements aim to enhance the overall
-reliability, flexibility and maintainability
+These improvements aim to enhance the overall reliability, flexibility and maintainability
 of the robotic system.
